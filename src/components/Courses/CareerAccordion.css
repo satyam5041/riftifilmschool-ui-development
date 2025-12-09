@@ -1,0 +1,78 @@
+.accordion-wrapper {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  margin-bottom: 20px;
+
+  .accordion-header {
+    background: #000;
+    color: #fff;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+
+    h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .icon {
+      transition: 0.3s;
+      font-size: 16px;
+
+      &.rotate {
+        transform: rotate(180deg);
+      }
+    }
+  }
+
+  .accordion-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+
+    &.open {
+      max-height: 1500px; 
+    }
+  }
+
+  .career-table {
+    display: flex;
+    flex-direction: column;
+
+    .career-row {
+      display: grid;
+      grid-template-columns: 35% 65%;
+      padding: 14px 20px;
+      border-bottom: 1px solid #eaeaea;
+
+      .label {
+        font-weight: 600;
+        font-size: 15px;
+        color: #333;
+      }
+
+      .value {
+        font-size: 15px;
+        color: #555;
+      }
+    }
+
+    .career-row:last-child {
+      border-bottom: none;
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  .career-table .career-row {
+    grid-template-columns: 100%;
+    row-gap: 5px;
+  }
+}

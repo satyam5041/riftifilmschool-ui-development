@@ -1,0 +1,28 @@
+.recruiters-wrapper {
+  padding: 50px 50px;
+  background: #fff;
+  }
+
+.recruiters-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.recruiters-slider-container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.recruiter-logo-box {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.recruiter-logo-box img {
+  max-height: 80px;
+  width: auto;
+  object-fit: contain;
+}
